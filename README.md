@@ -40,7 +40,7 @@ cd PasswordStrengthChecker
 pip install customtkinter
 pip install data-password-entropy
 
-3. Usage:
+**## Usage**
 
 ```bash
 Python password_checker.py
