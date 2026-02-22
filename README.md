@@ -33,15 +33,18 @@ A Python GUI application that evaluates the strength of passwords using multiple
 ```bash
 git clone https://github.com/<your-username>/PasswordStrengthChecker.git
 cd PasswordStrengthChecker
+```
 
 2. Install dependencies:
 
-
+```bash
 pip install customtkinter
 pip install data-password-entropy
+```
 
 ## Usage
 
 ```bash
-Python password_checker.py
+python password_checker.py
+```
 
